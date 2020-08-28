@@ -8,7 +8,10 @@ Want to help improve the wiki?
 Anyone can contribute to the wiki. If you want to become a contributor please register. If you spot anything in need of improvement, don't hesitate to make a suggestion. 
 
 ## Beginner's guide
+To be updated
 
 ## Religious denominations
+To be updated
 
-Nations
+## Nations
+To be updated
