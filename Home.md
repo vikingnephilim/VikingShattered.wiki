@@ -25,6 +25,8 @@ Anyone can contribute to the wiki. If you want to become a contributor please re
 	### Quranic	- Core creation -10%
 	### Usuli	- Mil tech -5%
 
+***
+
 ### New flavours of Christianity
 	### Bogomilist	- stability cost -10%, Army Morale +10%, Uses Patriarch and customised Icons
 	### Cathar	- TOTF +2, stability cost -10%, may recruit female generals, female advisor chance +20%, Uses mix of Protestant and Hussite aspects
@@ -39,10 +41,12 @@ Anyone can contribute to the wiki. If you want to become a contributor please re
 	### Paulician	- TOHER +2, stability cost -20%, Uses Patriarch and customised Icons
 	### Waldensian	- TOHER +2, technology cost -10%, Uses Fervor
 	
+***
+
 ### New flavours of Dharmic
 	### Bon		- TOHER +1, shock damage recieved -10%
 	### Jain	- TOHER/TOHEA+2, religious unity +50%
-	### Shakti	- global missionary strength +2%, build cost -10% 		(deity mechanics)
+	### Shakti	- global missionary strength +2%, build cost -10% 	(deity mechanics)
 		Shiva	- Shock Damage +10%, manpower recovery +5%
 		Ganesha - improve relation speed +10%, missionary strength +2%
 		Surya	- production efficiency +10%, inflation reduction -10%
@@ -58,6 +62,8 @@ Anyone can contribute to the wiki. If you want to become a contributor please re
 		Shakti	- movement speed +15%, siege ability +15%
 		Vishnu	- core creation cost -10%, discipline +5% 
 
+***
+
 ### New religion for Polynesians
 	### Manaism	- may explore, global colonial growth +20 (deity mechanics)
 		Wakea	- Dip Rep +1, core creation -10%
@@ -67,11 +73,15 @@ Anyone can contribute to the wiki. If you want to become a contributor please re
 		Pele	- discipline +5%, siege ability +5%
 		Namaka	- own coast naval combat bonus +1, naval morale +10%
 		
+***
+
 ### New flavours of Zoroastrian
 	### Khurmazta	- stability cost -10%, global tax +10%
 	### Manichean	- TOHEA +2, missionary strength +1% 
 	### Mazdaki	- global unrest -3, global tax +5%
 	
+***
+
 ### New flavours of Judaism
 	### Karaite	- TOHEA -2, idea cost -10%, tech cost -10%
 	### Hasidic 	- TOHEA -2, army morale +10%, admin tech cost -5%
