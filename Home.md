@@ -10,7 +10,7 @@ Anyone can contribute to the wiki. If you want to become a contributor please re
 ## Religious denominations
 
 ### New flavours of Islam
-| Denomination | Country Effects                                                                             | Mechanic |
+| ## Denomination | ## Country Effects                                                                             | ## Mechanic |
 |--------------|---------------------------------------------------------------------------------------------|----------|
 | Druze        | Heir chance +100%, Diplomatic Tech Cost reduction -10%, TOHER -1                            | Piety    |
 | Hurufi       | Heir chance +100%, Diplomatic Relation Slots +2, TOHER -1                                   | Piety    |
@@ -21,7 +21,7 @@ Anyone can contribute to the wiki. If you want to become a contributor please re
 | Zikri        | Heir chance +100%, Global Institution Spread +15%, Centre of Trade Upgrade Cost -10%        | Piety    |
 	
 ### New Schools of Islam (All Schools of Islam are now randomised on game spawn)
-| Denomination | Country Effects            |
+| ## Denomination | ## Country Effects            |
 |--------------|----------------------------|
 | Akbari       | Fire Damage Given +10%     |
 | Barelvi      | Fire Damage Received - 10% |
@@ -35,7 +35,7 @@ Anyone can contribute to the wiki. If you want to become a contributor please re
 ***
 
 ### New flavours of Catholic Heresy Christianity
-| Denomination | Country Effects                                                                         |Mechanic                                    |
+| Denomination | Country Effects                                                                         | Mechanic                                    |
 |--------------|-----------------------------------------------------------------------------------------|--------------------------------------------|
 | Cathar       | TOTF +2, Stability Cost -10%, May Recruit Female Generals, Female Advisor Chance +20%,  | Uses mix of Protestant and Hussite aspects |
 | Fraticelli   | TOTF +2, Yearly Legitimacy +1                                                           | Uses mix of Protestant and Hussite aspects |
@@ -45,7 +45,7 @@ Anyone can contribute to the wiki. If you want to become a contributor please re
 ***
 
 ### New flavours of Coptic Heresy Christianity
-| Denomination |                                           Country Effects                                           |        Mechanic       |
+| Denomination | Country Effects                                                                                     | Mechanic              |
 |--------------|-----------------------------------------------------------------------------------------------------|-----------------------|
 | Messalian    | Heir Chance +100%, May Recruit Female Generals, Female Advisor Chance +20%, Missionary Strength +1% | Uses Fervor           |
 | Monophysite  | TOTF +2, Global Tax Increase +20%                                                                   | Uses Coptic Blessings |
@@ -54,7 +54,7 @@ Anyone can contribute to the wiki. If you want to become a contributor please re
 ***
 
 ### New flavours of Orthodox Heresy Christianity
-| Denomination |            Country Effects            |               Mechanic              |
+| Denomination | Country Effects                       | Mechanic                            |
 |--------------|---------------------------------------|-------------------------------------|
 | Bogomilist   | Stability Cost -10%, Army Morale +10% | Uses Patriarch and customised Icons |
 | Iconoclast   | TOTF +4, Infantry Combat Ability +5%  | Uses Fervor                         |
@@ -64,21 +64,21 @@ Anyone can contribute to the wiki. If you want to become a contributor please re
 ***
 
 ### New flavours of Dharmic
-| Denomination |                 Country Effects                 |                           Mechanic                          |
+| Denomination | Country Effects                                 | Mechanic                                                    |
 | ------------ | ----------------------------------------------- | ----------------------------------------------------------- |
 | Bon          | TOHER +1, Shock Damage Received -10%            | Karma                                                       |
 | Jain         | TOHER/TOHEA+2, Religious Unity +50%             | Karma                                                       |
 | Shakti       | Global Missionary Strength +2%, Build Cost -10% | Deity Mechanics                                             |
 | Vishnuism    | Merchants +1, Global Trade Goods +10%           | Deity Mechanics                                             |
-| ------------ | ----------------------------------------------- | ----------------------------------------------------------- |
-| Religion     |                      Deity                      |                       Country Effects                       |
+|              |                                                 |                                                             |
+| Religion     |                      Deity                      | Country Effects                                             |
 | Shakti       | Shiva                                           | Fire Damage +10%, War Exhaustion -5%                        |
 | Shakti       | Ganesha                                         | Improve Relation Speed +10%, Global Missionary Strength +2% |
 | Shakti       | Surya                                           | Production Efficiency +10%, Global Tax +10%                 |
 | Shakti       | Ganga                                           | Build Time -15%, Build Cost -10%                            |
 | Shakti       | Shakti                                          | Movement Speed +15%, Siege Ability +15%                     |
 | Shakti       | Vishnu                                          | Core Creation Cost -10%, Discipline +5%                     |
-| ------------ | ----------------------------------------------- | ----------------------------------------------------------- |
+|              |                                                 |                                                             |
 | Vishnuism    | Shiva                                           | Shock Damage +10%, Manpower Recovery +5%                    |
 | Vishnuism    | Ganesha                                         | Improve Relation Speed +10%, Global Missionary Strength +2% |
 | Vishnuism    | Surya                                           | Production Efficiency +10%, Inflation Reduction Cost -10%   |
@@ -89,11 +89,11 @@ Anyone can contribute to the wiki. If you want to become a contributor please re
 ***
 
 ### New religion for Polynesians
-| Denomination |                           Country Effects                           |                           Mechanic                          |
+| Denomination | Country Effects                                                     | Mechanic                                                    |
 |--------------|---------------------------------------------------------------------|-------------------------------------------------------------|
 | Manaism      | May Recruit Explorers and Conquistadors, Global Colonial Growth +20 | Deity Mechanics                                             |
-|--------------| --------------------------------------------------------------------|-------------------------------------------------------------|
-|              |                                Deity                                |                       Country Effects                       |
+|              |                                                                     |                                                             |
+|              | Deity                                                               | Country Effects                                             |
 |              | Wakea                                                               | Diplomatic Reputation +1, Core Creation Cost -10%           |
 |              | Lona                                                                | Global Missionary Strength +2%, Global Tax +10%             |
 |              | Kane                                                                | Global Trade Goods +5%, Development Cost -10%               |
@@ -104,7 +104,7 @@ Anyone can contribute to the wiki. If you want to become a contributor please re
 ***
 
 ### New flavours of Zoroastrian
-| Denomination |                 Country Effects                | Mechanic |
+| Denomination | Country Effects                                | Mechanic |
 |--------------|------------------------------------------------|----------|
 | Khurmazta    | Stability Cost Reduction -10%, Global Tax +10% | NONE     |
 | Manichean    | TOHEA +2, Global Missionary Strength +1%       | NONE     |
@@ -113,7 +113,7 @@ Anyone can contribute to the wiki. If you want to become a contributor please re
 ***
 
 ### New flavours of Judaism
-| Denomination |                      Country Effects                     | Mechanic |
+| Denomination | Country Effects                                          | Mechanic |
 |--------------|----------------------------------------------------------|----------|
 | Karaite      | TOHEA -2, Idea Cost -10%, Technology Cost Reduction -10% | NONE     |
 | Hasidic      | TOHEA -2, Army Morale +10%, Admin Technology Cost -5%    | NONE     |
