@@ -10,13 +10,13 @@ Anyone can contribute to the wiki. If you want to become a contributor please re
 ## Religious denominations
 
 ### New flavours of Islam
-	Druze		- heir chance = 100%, dip tech cost reduction -10%, tolerance heretic -1
-	Hurufi		- heir chance = 100%, diplomatic relation slots +2, tolerance heretic -1
-	Kharijite	- heir chance = 100%, improve relation modifier +20%, harsh treatment cost -20%
-	Qarmatian	- heir chance = 100%, global ship cost -10%, heavy ship power -10%
-	Sufri		- heir chance = 100%, defensiveness +10%, hostile attrition +1
-	Yazidi		- heir chance = 100%, TOTF +3, TOHEA/TOHER -1, advisor pool +1, global missionary strength +1%
-	Zikri		- heir chance = 100%, global institution spread +15%, center of trade upgrade cost -10%
+	Druze		- heir chance - 100%, dip tech cost reduction -10%, tolerance heretic -1
+	Hurufi		- heir chance - 100%, diplomatic relation slots +2, tolerance heretic -1
+	Kharijite	- heir chance - 100%, improve relation modifier +20%, harsh treatment cost -20%
+	Qarmatian	- heir chance - 100%, global ship cost -10%, heavy ship power -10%
+	Sufri		- heir chance - 100%, defensiveness +10%, hostile attrition +1
+	Yazidi		- heir chance - 100%, TOTF +3, TOHEA/TOHER -1, advisor pool +1, global missionary strength +1%
+	Zikri		- heir chance - 100%, global institution spread +15%, center of trade upgrade cost -10%
 	
 ### New Schools of Islam (All Schools of Islam are now randomised on game spawn)
 	Akbari		- Fire Damage given +10%
@@ -40,7 +40,7 @@ Anyone can contribute to the wiki. If you want to become a contributor please re
 ***
 
 ### New flavours of Coptic Heresy Christianity
-	Messalian	- heir chance = 100%, may recruit female generals,female advisor chance +20%,Missionary Strength +1%, Uses Fervor
+	Messalian	- heir chance - 100%, may recruit female generals,female advisor chance +20%,Missionary Strength +1%, Uses Fervor
 	Monophysite	- TOTF +2, global tax increase +20%, Uses Coptic blessings
 	Nestorian	- TOTF +2, admin tech reduction -10%, Uses Coptic blessings
 
