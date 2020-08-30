@@ -10,7 +10,7 @@ Anyone can contribute to the wiki. If you want to become a contributor please re
 ## Religious denominations
 
 ### New flavours of Islam
-| ## Denomination | ## Country Effects                                                                             | ## Mechanic |
+| Denomination | Country Effects                                                                             | Mechanic |
 |--------------|---------------------------------------------------------------------------------------------|----------|
 | Druze        | Heir chance +100%, Diplomatic Tech Cost reduction -10%, TOHER -1                            | Piety    |
 | Hurufi       | Heir chance +100%, Diplomatic Relation Slots +2, TOHER -1                                   | Piety    |
@@ -21,7 +21,7 @@ Anyone can contribute to the wiki. If you want to become a contributor please re
 | Zikri        | Heir chance +100%, Global Institution Spread +15%, Centre of Trade Upgrade Cost -10%        | Piety    |
 	
 ### New Schools of Islam (All Schools of Islam are now randomised on game spawn)
-| ## Denomination | ## Country Effects            |
+| Denomination | Country Effects            |
 |--------------|----------------------------|
 | Akbari       | Fire Damage Given +10%     |
 | Barelvi      | Fire Damage Received - 10% |
