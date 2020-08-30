@@ -25,22 +25,33 @@ Anyone can contribute to the wiki. If you want to become a contributor please re
 	### Quranic	- Core creation -10%
 	### Usuli	- Mil tech -5%
 
+### Other adjustments for Islamic faiths
+	### Piety loss at ruler death now 20% instead of vanilla 75%.
+
 ***
 
-### New flavours of Christianity
-	### Bogomilist	- stability cost -10%, Army Morale +10%, Uses Patriarch and customised Icons
+### New flavours of Catholic Heresy Christianity
 	### Cathar	- TOTF +2, stability cost -10%, may recruit female generals, female advisor chance +20%, Uses mix of Protestant and Hussite aspects
 	### Fraticelli	- TOTF +2, yearly legitimacy +1, Uses mix of Protestant and Hussite aspects
-	### Iconoclast	- TOTF +4, Infantry Combat Ability +5%, Uses Fervor
 	### Lollard	- TOTF +2, stability cost -20%, Uses mix of Protestant and Hussite aspects
 	### Malankara	- Aggressive Expansion -10%, Missionary Strength +2%, Uses Fervor
+	### Waldensian	- TOHER +2, technology cost -10%, Uses Fervor
+
+***
+
+### New flavours of Coptic Heresy Christianity
 	### Messalian	- heir chance = 100%, may recruit female generals,female advisor chance +20%,Missionary Strength +1%, Uses Fervor
 	### Monophysite	- TOTF +2, global tax increase +20%, Uses Coptic blessings
-	### Monothelite	- TOTF +2, global autonomy -5%, Uses Patriarch and customised Icons
 	### Nestorian	- TOTF +2, admin tech reduction -10%, Uses Coptic blessings
+
+***
+
+### New flavours of Orthodox Heresy Christianity
+	### Bogomilist	- stability cost -10%, Army Morale +10%, Uses Patriarch and customised Icons
+	### Iconoclast	- TOTF +4, Infantry Combat Ability +5%, Uses Fervor
+	### Monothelite	- TOTF +2, global autonomy -5%, Uses Patriarch and customised Icons
 	### Paulician	- TOHER +2, stability cost -20%, Uses Patriarch and customised Icons
-	### Waldensian	- TOHER +2, technology cost -10%, Uses Fervor
-	
+
 ***
 
 ### New flavours of Dharmic
@@ -87,7 +98,3 @@ Anyone can contribute to the wiki. If you want to become a contributor please re
 	### Hasidic 	- TOHEA -2, army morale +10%, admin tech cost -5%
 	### Haymanot 	- TOHEA -2, defensiveness +15%, admin tech cost -5%
 	### Samaritan	- TOHEA -2, advisor cost, admin tech cost -5%
-
-## Other changes
-
-	### Piety loss at ruler death now 20% instead of vanilla 75%.
