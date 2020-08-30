@@ -7,9 +7,6 @@ Europa Universalis IV is a grand strategy wargame developed by Paradox Developme
 Want to help improve the wiki?
 Anyone can contribute to the wiki. If you want to become a contributor please register. If you spot anything in need of improvement, don't hesitate to make a suggestion. 
 
-## Beginner's guide
-To be updated
-
 ## Religious denominations
 
 ### New flavours of Islam
@@ -80,6 +77,3 @@ To be updated
 	### Hasidic 	- TOHEA -2, army morale +10%, admin tech cost -5%
 	### Haymanot 	- TOHEA -2, defensiveness +15%, admin tech cost -5%
 	### Samaritan	- TOHEA -2, advisor cost, admin tech cost -5%
-
-## Nations
-To be updated
