@@ -97,4 +97,4 @@ Anyone can contribute to the wiki. If you want to become a contributor please re
 	### Karaite	- TOHEA -2, idea cost -10%, tech cost -10%
 	### Hasidic 	- TOHEA -2, army morale +10%, admin tech cost -5%
 	### Haymanot 	- TOHEA -2, defensiveness +15%, admin tech cost -5%
-	### Samaritan	- TOHEA -2, advisor cost, admin tech cost -5%
+	### Samaritan	- TOHEA -2, advisor cost -15%, admin tech cost -5%
