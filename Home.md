@@ -70,21 +70,27 @@ Anyone can contribute to the wiki. If you want to become a contributor please re
 | Jain         | TOHER/TOHEA+2, Religious Unity +50%             | Karma                                                       |
 | Shakti       | Global Missionary Strength +2%, Build Cost -10% | Deity Mechanics                                             |
 | Vishnuism    | Merchants +1, Global Trade Goods +10%           | Deity Mechanics                                             |
-|              |                                                 |                                                             |
-| Religion     |                      Deity                      | Country Effects                                             |
-| Shakti       | Shiva                                           | Fire Damage +10%, War Exhaustion -5%                        |
-| Shakti       | Ganesha                                         | Improve Relation Speed +10%, Global Missionary Strength +2% |
-| Shakti       | Surya                                           | Production Efficiency +10%, Global Tax +10%                 |
-| Shakti       | Ganga                                           | Build Time -15%, Build Cost -10%                            |
-| Shakti       | Shakti                                          | Movement Speed +15%, Siege Ability +15%                     |
-| Shakti       | Vishnu                                          | Core Creation Cost -10%, Discipline +5%                     |
-|              |                                                 |                                                             |
-| Vishnuism    | Shiva                                           | Shock Damage +10%, Manpower Recovery +5%                    |
-| Vishnuism    | Ganesha                                         | Improve Relation Speed +10%, Global Missionary Strength +2% |
-| Vishnuism    | Surya                                           | Production Efficiency +10%, Inflation Reduction Cost -10%   |
-| Vishnuism    | Ganga                                           | Interest -25%, Build Time -10%                              |
-| Vishnuism    | Shakti                                          | Core Creation Cost -10%, Army Morale +5%                    |
-| Vishnuism    | Vishnu                                          | Hostile Attrition +1, Defensiveness +20%                    |
+
+### Deities for Shakti
+|                      Deity                      | Country Effects                                             |
+| ----------------------------------------------- | ----------------------------------------------------------- |
+| Shiva                                           | Fire Damage +10%, War Exhaustion -5%                        |
+| Ganesha                                         | Improve Relation Speed +10%, Global Missionary Strength +2% |
+| Surya                                           | Production Efficiency +10%, Global Tax +10%                 |
+| Ganga                                           | Build Time -15%, Build Cost -10%                            |
+| Shakti                                          | Movement Speed +15%, Siege Ability +15%                     |
+| Vishnu                                          | Core Creation Cost -10%, Discipline +5%                     |
+
+### Deities for Vishnuism
+
+|                      Deity                      | Country Effects                                             |
+| ----------------------------------------------- | ----------------------------------------------------------- |
+| Shiva                                           | Shock Damage +10%, Manpower Recovery +5%                    |
+| Ganesha                                         | Improve Relation Speed +10%, Global Missionary Strength +2% |
+| Surya                                           | Production Efficiency +10%, Inflation Reduction Cost -10%   |
+| Ganga                                           | Interest -25%, Build Time -10%                              |
+| Shakti                                          | Core Creation Cost -10%, Army Morale +5%                    |
+| Vishnu                                          | Hostile Attrition +1, Defensiveness +20%                    |
 
 ***
 
@@ -92,15 +98,18 @@ Anyone can contribute to the wiki. If you want to become a contributor please re
 | Denomination | Country Effects                                                     | Mechanic                                                    |
 |--------------|---------------------------------------------------------------------|-------------------------------------------------------------|
 | Manaism      | May Recruit Explorers and Conquistadors, Global Colonial Growth +20 | Deity Mechanics                                             |
-|              |                                                                     |                                                             |
-|              | Deity                                                               | Country Effects                                             |
-|              | Wakea                                                               | Diplomatic Reputation +1, Core Creation Cost -10%           |
-|              | Lona                                                                | Global Missionary Strength +2%, Global Tax +10%             |
-|              | Kane                                                                | Global Trade Goods +5%, Development Cost -10%               |
-|              | Paka'a                                                              | Trade Efficiency +10%, Global Ship Trade Power +20%         |
-|              | Pele                                                                | Discipline +5%, Siege Ability +5%                           |
-|              | Namaka                                                              | Own Coast Naval Combat Bonus +1, Naval Morale +10%          |
-		
+
+### Deities for Manaism
+
+| Deity                                                               | Country Effects                                             |
+|---------------------------------------------------------------------|-------------------------------------------------------------|
+| Wakea                                                               | Diplomatic Reputation +1, Core Creation Cost -10%           |
+| Lona                                                                | Global Missionary Strength +2%, Global Tax +10%             |
+| Kane                                                                | Global Trade Goods +5%, Development Cost -10%               |
+| Paka'a                                                              | Trade Efficiency +10%, Global Ship Trade Power +20%         |
+| Pele                                                                | Discipline +5%, Siege Ability +5%                           |
+| Namaka                                                              | Own Coast Naval Combat Bonus +1, Naval Morale +10%          |
+	
 ***
 
 ### New flavours of Zoroastrian
