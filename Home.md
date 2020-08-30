@@ -40,13 +40,13 @@ Anyone can contribute to the wiki. If you want to become a contributor please re
 | Cathar       | TOTF +2, Stability Cost -10%, May Recruit Female Generals, Female Advisor Chance +20%,  | Uses mix of Protestant and Hussite aspects |
 | Fraticelli   | TOTF +2, Yearly Legitimacy +1                                                           | Uses mix of Protestant and Hussite aspects |
 | Lollard      | TOTF +2, Stability Cost -20%                                                            | Uses mix of Protestant and Hussite aspects |
-| Malankara    | Aggressive Expansion Reduction -10%, Missionary Strength +2%                            | Uses Fervor                                |
 | Waldensian   | TOHER +2, Technology Cost -10%                                                          | Uses Fervor                                |
 ***
 
 ### New flavours of Coptic Heresy Christianity
 | Denomination | Country Effects                                                                                     | Mechanic              |
 |--------------|-----------------------------------------------------------------------------------------------------|-----------------------|
+| Malankara    | Aggressive Expansion Reduction -10%, Missionary Strength +2%                                        | Uses Fervor           |
 | Messalian    | Heir Chance +100%, May Recruit Female Generals, Female Advisor Chance +20%, Missionary Strength +1% | Uses Fervor           |
 | Monophysite  | TOTF +2, Global Tax Increase +20%                                                                   | Uses Coptic Blessings |
 | Nestorian    | TOTF +2, Administration Tech Reduction -10%                                                         | Uses Coptic Blessings |
