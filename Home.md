@@ -133,24 +133,6 @@ Anyone can contribute to the wiki. If you want to become a contributor please re
 | Ganga                                           | Interest -25%, Build Time -10%                              |
 | Shakti                                          | Core Creation Cost -10%, Army Morale +5%                    |
 | Vishnu                                          | Hostile Attrition +1, Defensiveness +20%                    |
-
-***
-
-### New religion for Polynesians
-| Denomination | Country Effects                                                     | Mechanic                                                    |
-|--------------|---------------------------------------------------------------------|-------------------------------------------------------------|
-| Manaism      | May Recruit Explorers and Conquistadors, Global Colonial Growth +20 | Deity Mechanics                                             |
-
-### Deities for Manaism
-
-| Deity                                                               | Country Effects                                             |
-|---------------------------------------------------------------------|-------------------------------------------------------------|
-| Wakea                                                               | Diplomatic Reputation +1, Core Creation Cost -10%           |
-| Lona                                                                | Global Missionary Strength +2%, Global Tax +10%             |
-| Kane                                                                | Global Trade Goods +5%, Development Cost -10%               |
-| Paka'a                                                              | Trade Efficiency +10%, Global Ship Trade Power +20%         |
-| Pele                                                                | Discipline +5%, Siege Ability +5%                           |
-| Namaka                                                              | Own Coast Naval Combat Bonus +1, Naval Morale +10%          |
 	
 ***
 
@@ -170,3 +152,51 @@ Anyone can contribute to the wiki. If you want to become a contributor please re
 | Hasidic      | TOHEA -2, Army Morale +10%, Admin Technology Cost -5%    | NONE     |
 | Haymanot     | TOHEA -2, Defensiveness +15%, Admin Technology Cost -5%  | NONE     |
 | Samaritan    | TOHEA -2, Advisor Cost -15%, Admin Technology Cost -5%   | NONE     |
+
+***
+
+### New flavours of Paganism
+| Denomination | Country Effects                                          | Mechanic |
+|--------------|----------------------------------------------------------|----------|
+| Druidic      | TOHEA -2, Idea Cost -10%, Technology Cost Reduction -10% | Cults |
+| Hellenic     | TOHEA -2, Idea Cost -10%, Technology Cost Reduction -10% | Deity |
+| Manaism      | May Recruit Explorers and Conquistadors, Global Colonial Growth +20 | Deity |
+| Romuva       | TOHEA -2, Army Morale +10%, Admin Technology Cost -5%    | Syncretic Faith Ability |
+| Slavic       | TOHEA -2, Army Morale +10%, Admin Technology Cost -5%    | Syncretic Faith Ability |
+| Suomenusko   | TOHEA -2, Defensiveness +15%, Admin Technology Cost -5%  | Syncretic Faith Ability |
+| Zunist       | TOHEA -2, Army Morale +10%, Admin Technology Cost -5%    | Syncretic Faith Ability |
+
+### Cults for Druidic
+
+| Cults                                                               | Country Effects                                             |
+|---------------------------------------------------------------------|-------------------------------------------------------------|
+| Faeries                                                             | Movement Speed +25%           |
+| Wickerman                                                           | Global Missionary Strength +3%            |
+| Druidic Emissary                                                    | Diplomatic Reputation +2               |
+| Forest Mists                                                        | Production Efficiency +15%         |
+| Esbat                                                               | Land Leader Siege +1, Land Leader Fire +1                           |
+| Muslim Influences                                                   | Idea Cost -10%          |
+| Christian Influences                                                | Global Institution Spread +10%          |
+| Norse Influences                                                    | Colonists +2          |
+
+### Deities for Hellenic
+
+| Deity                                                               | Country Effects                                             |
+|---------------------------------------------------------------------|-------------------------------------------------------------|
+| Zeus                                                                | Core Creation Cost -10%, Aggressive Expansion Impact -10%   |
+| Poseidon                                                            | Ship Capture Chance +25%, Ship Durability +20%              |
+| Ares                                                                | Discipline +5%, Stability Cost to Declare War -1            |
+| Athena                                                              | Technology Cost -10%, Production Efficiency +10%            |
+| Hermes                                                              | Envoy Travel Time -33%, Improve Relations Speed +20%        |
+| Aphrodite                                                           | Diplomatic Reputation +1, Improve Relations Speed +30%      |
+
+### Deities for Manaism
+
+| Deity                                                               | Country Effects                                             |
+|---------------------------------------------------------------------|-------------------------------------------------------------|
+| Wakea                                                               | Diplomatic Reputation +1, Core Creation Cost -10%           |
+| Lona                                                                | Global Missionary Strength +2%, Global Tax +10%             |
+| Kane                                                                | Global Trade Goods +5%, Development Cost -10%               |
+| Paka'a                                                              | Trade Efficiency +10%, Global Ship Trade Power +20%         |
+| Pele                                                                | Discipline +5%, Siege Ability +5%                           |
+| Namaka                                                              | Own Coast Naval Combat Bonus +1, Naval Morale +10%          |
