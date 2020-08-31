@@ -158,13 +158,13 @@ Anyone can contribute to the wiki. If you want to become a contributor please re
 ### New flavours of Paganism
 | Denomination | Country Effects                                          | Mechanic |
 |--------------|----------------------------------------------------------|----------|
-| Druidic      | TOHEA -2, Idea Cost -10%, Technology Cost Reduction -10% | Cults |
-| Hellenic     | TOHEA -2, Idea Cost -10%, Technology Cost Reduction -10% | Deity |
+| Druidic      | Discipline +5%, Female Advisor Chance +50% | Cults |
+| Hellenic     | TOTF +1, TOHER +1 | Deity |
 | Manaism      | May Recruit Explorers and Conquistadors, Global Colonial Growth +20 | Deity |
-| Romuva       | TOHEA -2, Army Morale +10%, Admin Technology Cost -5%    | Syncretic Faith Ability |
-| Slavic       | TOHEA -2, Army Morale +10%, Admin Technology Cost -5%    | Syncretic Faith Ability |
-| Suomenusko   | TOHEA -2, Defensiveness +15%, Admin Technology Cost -5%  | Syncretic Faith Ability |
-| Zunist       | TOHEA -2, Army Morale +10%, Admin Technology Cost -5%    | Syncretic Faith Ability |
+| Romuva       | TOTF +1, Fort Maintenance -10%  | Syncretic Faith Ability |
+| Slavic       | Culture Conversion Cost -15%, Global Missionary Strength +3% | Syncretic Faith Ability |
+| Suomenusko   | Defensiveness +10%, Number of Accepted Cultures +1  | Syncretic Faith Ability |
+| Zunist       | TOTF +3, Hostile Attrition +1 | Syncretic Faith Ability |
 
 ### Cults for Druidic
 
