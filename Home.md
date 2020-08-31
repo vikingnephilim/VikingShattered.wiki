@@ -63,6 +63,48 @@ Anyone can contribute to the wiki. If you want to become a contributor please re
 
 ***
 
+### Icons for Bogomilist
+
+|                      Icon                       | Country Effects                                             |
+| ----------------------------------------------- | ----------------------------------------------------------- |
+| Icon of St Michael                              | Army Tradition +50%, Defensiveness +25%                     |
+| Icon of St Eleusa                               | Monthly Splendor +1, Power Projection from Insults +10%     |
+| Icon of St Pancreator                           | Inflation Reduction Cost -10%, Interest -50%                |
+| Icon of St Nicholas                             | Governing Capacity +10%, State Governing Cost -10%          |
+| Icon of St Climicus                             | Innovativeness +50%, Institution spread in true faith +10%  |
+
+***
+
+### Icons for Monothelite
+
+|                      Icon                       | Country Effects                                             |
+| ----------------------------------------------- | ----------------------------------------------------------- |
+| Icon of St Michael                              | War Taxes cost -50%, Manpower in true faith provinces +50%  |
+| Icon of St Eleusa                               | Religious Unity, Global Religious Conversion Resistance +10%|
+| Icon of St Pancreator                           | War Exhaustion -10%, War Exhaustion Cost -10%               |
+| Icon of St Nicholas                             | Possible Policies +1, Core Creation Cost -10%               |
+| Icon of St Climicus                             | Autonomy Change Time -20%, Global Autonomy -5%              |
+
+***
+
+### Icons for Paulician
+
+|                      Icon                       | Country Effects                                             |
+| ----------------------------------------------- | ----------------------------------------------------------- |
+| Icon of St Michael                              | Land attrition -10%, Morale from Reserves +5%               |
+| Icon of St Eleusa                               | Promote Culture Cost -25%, Years of Nationalism -5          |
+| Icon of St Pancreator                           | All Powers Cost -5%                                         |
+| Icon of St Nicholas                             | Discovered Spy Impact -10%, Global Missionary Strength +3%  |
+| Icon of St Climicus                             | Warscore v Other Religions -20%, Prestige from Converted Development +50%  |
+
+***
+
+### Other adjustments for Christian faiths
+| Fervor Gain is now 2 per stability. Up from vanilla 1    |
+|----------------------------------------------------------|
+
+***
+
 ### New flavours of Dharmic
 | Denomination | Country Effects                                 | Mechanic                                                    |
 | ------------ | ----------------------------------------------- | ----------------------------------------------------------- |
