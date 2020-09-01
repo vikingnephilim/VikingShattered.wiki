@@ -9,6 +9,42 @@ Anyone can contribute to the wiki. If you want to become a contributor please re
 
 ## Religious denominations
 
+### Original Game Religions
+| Denomination | Country Effects                                                                             | Mechanic |
+|--------------|---------------------------------------------------------------------------------------------|----------|
+| Anglican        | -10% Development Cost, Innovativeness +50% | Uses Anglican aspects |
+| Catholic        | TOTF +1, TOHER -1 | Curia |
+| Coptic        | TOTF +1, Fort Defense +10% | Uses Coptic Blessings    |
+| Hussite        | Missionary Strength v Heretics +2%, Shock Damage Recieved -5%                          | Uses Hussite aspects |
+| Protestant       | National Tax +10%, Improve Relations +15% | Uses Protestant aspects    |
+| Reformed    | TOHER +2, Possible Advisors +1 | Uses Fervor |
+|  |  |  |
+| Ibadi | Heir chance +100%, Good Produced +10% | Piety |
+| Sunni | Heir chance +100%, Cavalry Ratio +10% | Piety |
+| Shia | Heir chance +100%, Morale of Armies +5% | Piety |
+|  |  |  |
+| Confucian | TOHER +2, Administrative Tech Cost -10% | Harmony |
+| Mahayana | TOHER +2, Idea Cost -5% | Karma |
+| Shinto | Morale of Armies +10% | Isolationism |
+| Theravada | TOHER +2, Advisor Cost -10% | Karma |
+| Vajrayana | TOHER +1, Morale of Armies +5% | Karma |
+|  |  |  |
+| Hinduism | TOTF +1, TOHEA +1 | Deity Mechanic |
+| Sikhism | Military Tech Cost -10%, Morale of Armies +10% | Karma |
+|  |  |  |
+| Animism | TOTF +1, National Unrest | None |
+| Fetishist (renamed to: ) | TOHEA +2, Diplomatic Reputation +1 | Cults |
+| Inti | TOTF +1, Monthly autonomy change -5% | Native Religion Reform / Authority Mechanic |
+| Mayan | TOTF +1, Possible advisors +1 | Native Religion Reform Mechanic |
+| Nahuatl | National Unrest -2, Morale of Armies +10% | Native Religion Reform / Doom Mechanic |
+| Norse (renamed to: Asatrú) | TOTF +1, TOHEA +1 | Deity Mechanic |
+| Tengri | Cavalry to Infantry Ratio +25%, Regiment Cost -20% | Syncretic Faith Ability |
+| Totemist | TOTF +1, National Unrest | None |
+|  |  |  |
+| Judaism | TOTF +2, Possible Advisors +1 | None |
+| Zoroastrian | TOTF +2, Trade Efficiency +10% | Karma |
+
+***
 ### New flavours of Islam
 | Denomination | Country Effects                                                                             | Mechanic |
 |--------------|---------------------------------------------------------------------------------------------|----------|
