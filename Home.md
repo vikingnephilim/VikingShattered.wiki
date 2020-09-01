@@ -197,9 +197,9 @@ Anyone can contribute to the wiki. If you want to become a contributor please re
 | Druidic      | Discipline +5%, Female Advisor Chance +50% | Cults |
 | Hellenic     | TOTF +1, TOHER +1 | Deity |
 | Manaism      | May Recruit Explorers and Conquistadors, Global Colonial Growth +20 | Deity |
-| Romuva       | TOTF +1, Fort Maintenance -10%  | Syncretic Faith Ability |
-| Slavic       | Culture Conversion Cost -15%, Global Missionary Strength +3% | Syncretic Faith Ability |
+| Slovianskan  | Culture Conversion Cost -15%, Global Missionary Strength +3% | Syncretic Faith Ability |
 | Suomenusko   | Defensiveness +10%, Number of Accepted Cultures +1  | Syncretic Faith Ability |
+| Vidilist     | TOTF +1, Fort Maintenance -10%  | Syncretic Faith Ability |
 | Zunist       | TOTF +3, Hostile Attrition +1 | Syncretic Faith Ability |
 
 ### Cults for Druidic
