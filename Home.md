@@ -25,7 +25,7 @@ Anyone can contribute to the wiki. If you want to become a contributor please re
 |              |                                                                                             |          |
 | Confucian    | TOHER +2, Administrative Tech Cost -10%                                                     | Harmony  |
 | Mahayana     | TOHER +2, Idea Cost -5%                                                                     | Karma    |
-| Shinto       | Morale of Armies +10%                                                                       | Isolationism |
+| Shinto       | Morale of Armies +10%, Discipline +2.5%                                                     | Isolationism |
 | Theravada    | TOHER +2, Advisor Cost -10%                                                                 | Karma    |
 | Vajrayana    | TOHER +1, Morale of Armies +5%                                                              | Karma    |
 |              |                                                                                             |          |
