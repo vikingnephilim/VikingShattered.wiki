@@ -29,7 +29,7 @@ Anyone can contribute to the wiki. If you want to become a contributor please re
 | Theravada    | TOHER +2, Advisor Cost -10%                                                                 | Karma    |
 | Vajrayana    | TOHER +1, Morale of Armies +5%                                                              | Karma    |
 |              |                                                                                             |          |
-| Hinduism (renamed to: Shaivism) | TOTF +1, TOHEA +1                                                        | Deity Mechanic |
+| Hinduism     | TOTF +1, TOHEA +1                                                                           | Deity Mechanic |
 | Sikhism      | Military Tech Cost -10%, Morale of Armies +10%                                              | None     |
 |              |                                                                                             |          |
 | Animism      | TOTF +1, National Unrest                                                                    | None     |
