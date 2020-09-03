@@ -51,10 +51,10 @@ Anyone can contribute to the wiki. If you want to become a contributor please re
 | Druze        | Heir chance +100%, Diplomatic Tech Cost reduction -10%, TOHER -1                            | Piety    |
 | Hurufi       | Heir chance +100%, Diplomatic Relation Slots +2, TOHER -1                                   | Piety    |
 | Kharijite    | Heir chance +100%, Improve Relations +20%, Harsh Treatment Cost -20%                        | Piety    |
-| Qarmatian    | Heir chance +100%, Global Ship Cost -10%, Heavy Ship Power -10%                             | Piety    |
+| Qarmatian    | Heir chance +100%, Ship Cost -10%, Heavy Ship Power -10%                                    | Piety    |
 | Sufri        | Heir chance +100%, Defensiveness +10%, Hostile Attrition +1                                 | Piety    |
-| Yazidi       | Heir chance +100%, TOTF +3, TOHEA/TOHER -1, Advisor Pool +1, Global Missionary Strength +1% | Piety    |
-| Zikri        | Heir chance +100%, Global Institution Spread +15%, Centre of Trade Upgrade Cost -10%        | Piety    |
+| Yazidi       | Heir chance +100%, TOTF +3, TOHEA/TOHER -1, Advisor Pool +1, Missionary Strength +1%        | Piety    |
+| Zikri        | Heir chance +100%, Institution Spread +15%, Centre of Trade Upgrade Cost -10%               | Piety    |
 	
 ### New Schools of Islam (All Schools of Islam are now randomised on game spawn)
 | Denomination | Country Effects            |
@@ -84,7 +84,7 @@ Anyone can contribute to the wiki. If you want to become a contributor please re
 |--------------|-----------------------------------------------------------------------------------------------------|-----------------------|
 | Malankara    | Aggressive Expansion Reduction -10%, Missionary Strength +2%                                        | Uses Fervor           |
 | Messalian    | Heir Chance +100%, May Recruit Female Generals, Female Advisor Chance +20%, Missionary Strength +1% | Uses Fervor           |
-| Monophysite  | TOTF +2, Global Tax Increase +20%                                                                   | Uses Coptic Blessings |
+| Miaphysite   | TOTF +2, National Tax Increase +20%                                                                 | Uses Coptic Blessings |
 | Nestorian    | TOTF +2, Administration Tech Reduction -10%                                                         | Uses Coptic Blessings |
 
 ***
@@ -94,7 +94,7 @@ Anyone can contribute to the wiki. If you want to become a contributor please re
 |--------------|---------------------------------------|-------------------------------------|
 | Bogomilist   | Stability Cost -10%, Army Morale +10% | Uses Patriarch and customised Icons |
 | Iconoclast   | TOTF +4, Infantry Combat Ability +5%  | Uses Fervor                         |
-| Monothelite  | TOTF +2, Global Autonomy -5%          | Uses Patriarch and customised Icons |
+| Monothelite  | TOTF +2, National Autonomy -5%        | Uses Patriarch and customised Icons |
 | Paulician    | TOHER +2, Stability Cost -20%         | Uses Patriarch and customised Icons |
 
 ***
@@ -116,10 +116,10 @@ Anyone can contribute to the wiki. If you want to become a contributor please re
 |                      Icon                       | Country Effects                                             |
 | ----------------------------------------------- | ----------------------------------------------------------- |
 | Icon of St Michael                              | War Taxes cost -50%, Manpower in true faith provinces +50%  |
-| Icon of St Eleusa                               | Religious Unity, Global Religious Conversion Resistance +10%|
+| Icon of St Eleusa                               | Religious Unity, Religious Conversion Resistance +10%       |
 | Icon of St Pancreator                           | War Exhaustion -10%, War Exhaustion Cost -10%               |
 | Icon of St Nicholas                             | Possible Policies +1, Core Creation Cost -10%               |
-| Icon of St Climicus                             | Autonomy Change Time -20%, Global Autonomy -5%              |
+| Icon of St Climicus                             | Autonomy Change Time -20%, National Autonomy -5%            |
 
 ***
 
@@ -130,7 +130,7 @@ Anyone can contribute to the wiki. If you want to become a contributor please re
 | Icon of St Michael                              | Land attrition -10%, Morale from Reserves +5%               |
 | Icon of St Eleusa                               | Promote Culture Cost -25%, Years of Nationalism -5          |
 | Icon of St Pancreator                           | All Powers Cost -5%                                         |
-| Icon of St Nicholas                             | Discovered Spy Impact -10%, Global Missionary Strength +3%  |
+| Icon of St Nicholas                             | Discovered Spy Impact -10%, Missionary Strength +3%         |
 | Icon of St Climicus                             | Warscore v Other Religions -20%, Prestige from Converted Development +50%  |
 
 ***
@@ -146,15 +146,15 @@ Anyone can contribute to the wiki. If you want to become a contributor please re
 | ------------ | ----------------------------------------------- | ----------------------------------------------------------- |
 | Bon          | TOHER +1, Shock Damage Received -10%            | Karma                                                       |
 | Jain         | TOHER/TOHEA+2, Religious Unity +50%             | Karma                                                       |
-| Shakti       | Global Missionary Strength +2%, Build Cost -10% | Deity Mechanics                                             |
-| Vishnuism    | Merchants +1, Global Trade Goods +10%           | Deity Mechanics                                             |
+| Shakti       | Missionary Strength +2%, Build Cost -10%        | Deity Mechanics                                             |
+| Vishnuism    | Merchants +1, Trade Goods +10%                  | Deity Mechanics                                             |
 
 ### Deities for Shakti
 |                      Deity                      | Country Effects                                             |
 | ----------------------------------------------- | ----------------------------------------------------------- |
 | Shiva                                           | Fire Damage +10%, War Exhaustion -5%                        |
-| Ganesha                                         | Improve Relation Speed +10%, Global Missionary Strength +2% |
-| Surya                                           | Production Efficiency +10%, Global Tax +10%                 |
+| Ganesha                                         | Improve Relation Speed +10%, Missionary Strength +2%        |
+| Surya                                           | Production Efficiency +10%, National Tax +10%               |
 | Ganga                                           | Build Time -15%, Build Cost -10%                            |
 | Shakti                                          | Movement Speed +15%, Siege Ability +15%                     |
 | Vishnu                                          | Core Creation Cost -10%, Discipline +5%                     |
@@ -164,7 +164,7 @@ Anyone can contribute to the wiki. If you want to become a contributor please re
 |                      Deity                      | Country Effects                                             |
 | ----------------------------------------------- | ----------------------------------------------------------- |
 | Shiva                                           | Shock Damage +10%, Manpower Recovery +5%                    |
-| Ganesha                                         | Improve Relation Speed +10%, Global Missionary Strength +2% |
+| Ganesha                                         | Improve Relation Speed +10%, Missionary Strength +2%        |
 | Surya                                           | Production Efficiency +10%, Inflation Reduction Cost -10%   |
 | Ganga                                           | Interest -25%, Build Time -10%                              |
 | Shakti                                          | Core Creation Cost -10%, Army Morale +5%                    |
@@ -173,11 +173,11 @@ Anyone can contribute to the wiki. If you want to become a contributor please re
 ***
 
 ### New flavours of Zoroastrian
-| Denomination | Country Effects                                | Mechanic |
-|--------------|------------------------------------------------|----------|
-| Khurmazta    | Stability Cost Reduction -10%, Global Tax +10% | NONE     |
-| Manichean    | TOHEA +2, Global Missionary Strength +1%       | NONE     |
-| Mazdaki      | Global Unrest -3, Global Tax +5%               | NONE     |
+| Denomination | Country Effects                                 | Mechanic |
+|--------------|-------------------------------------------------|----------|
+| Khurmazta    | Stability Cost Reduction -10%,National Tax +10% | NONE     |
+| Manichean    | TOHEA +2, Missionary Strength +1%               | NONE     |
+| Mazdaki      | National Unrest -3, National Tax +5%            | NONE     |
 	
 ***
 
@@ -194,10 +194,17 @@ Anyone can contribute to the wiki. If you want to become a contributor please re
 ### New flavours of Paganism
 | Denomination | Country Effects                                          | Mechanic |
 |--------------|----------------------------------------------------------|----------|
+| Akoism       | Trade Goods +15%, Trade Efficiency +15%                  | Cults    |
+| Bidaism      | TOHEA +2, Inflation Reduction Cost -15%                  | Cults    |
+| Bornoism     | TOHEA +2, Trade Power +15%                               | Cults    |
 | Druidic      | Discipline +5%, Female Advisor Chance +50%               | Cults    |
 | Hellenic     | TOTF +1, TOHER +1                                        | Deity |
-| Manaism      | May Recruit Explorers and Conquistadors, Global Colonial Growth +20 | Deity |
-| Slovianskan  | Culture Conversion Cost -15%, Global Missionary Strength +3% | Syncretic Faith Ability |
+| Kalenjenism  | TOHEA +2, Defensiveness +15%                             | Cults    |
+| Manaism      | May Recruit Explorers and Conquistadors, Colonial Growth +20 | Deity |
+| Orisanism    | Discipline +5%, Missionary Strength +2%                  | Cults    |
+| Rooganism    | Merchants +1, Diplomats +1                               | Cults    |
+| Sanism       | Diplomatic Reputation +1, Colonial Growth +15            | Cults    |
+| Slovianskan  | Culture Conversion Cost -15%, Missionary Strength +3%    | Syncretic Faith Ability |
 | Suomenusko   | Defensiveness +10%, Number of Accepted Cultures +1       | Syncretic Faith Ability |
 | Vidilist     | TOTF +1, Fort Maintenance -10%                           | Syncretic Faith Ability |
 | Zunist       | TOTF +3, Hostile Attrition +1                            | Syncretic Faith Ability |
@@ -206,14 +213,14 @@ Anyone can contribute to the wiki. If you want to become a contributor please re
 
 | Cults                                                               | Country Effects                                             |
 |---------------------------------------------------------------------|-------------------------------------------------------------|
-| Faeries                                                             | Movement Speed +25%           |
-| Wickerman                                                           | Global Missionary Strength +3%            |
-| Druidic Emissary                                                    | Diplomatic Reputation +2               |
-| Forest Mists                                                        | Production Efficiency +15%         |
-| Esbat                                                               | Land Leader Siege +1, Land Leader Fire +1                           |
-| Muslim Influences                                                   | Idea Cost -10%          |
-| Christian Influences                                                | Global Institution Spread +10%          |
-| Norse Influences                                                    | Colonists +2          |
+| Faeries                                                             | Movement Speed +25%                                         |
+| Wickerman                                                           | Missionary Strength +3%                                     |
+| Druidic Emissary                                                    | Diplomatic Reputation +2                                    |
+| Forest Mists                                                        | Production Efficiency +15%                                  |
+| Esbat                                                               | Land Leader Siege +1, Land Leader Fire +1                   |
+| Muslim Influences                                                   | Idea Cost -10%                                              |
+| Christian Influences                                                | Institution Spread +10%                                     |
+| Norse Influences                                                    | Colonists +2                                                |
 
 ### Deities for Hellenic
 
@@ -231,8 +238,8 @@ Anyone can contribute to the wiki. If you want to become a contributor please re
 | Deity                                                               | Country Effects                                             |
 |---------------------------------------------------------------------|-------------------------------------------------------------|
 | Wakea                                                               | Diplomatic Reputation +1, Core Creation Cost -10%           |
-| Lona                                                                | Global Missionary Strength +2%, Global Tax +10%             |
-| Kane                                                                | Global Trade Goods +5%, Development Cost -10%               |
-| Paka'a                                                              | Trade Efficiency +10%, Global Ship Trade Power +20%         |
+| Lona                                                                | Missionary Strength +2%, National Tax +10%                  |
+| Kane                                                                | Trade Goods +5%, Development Cost -10%                      |
+| Paka'a                                                              | Trade Efficiency +10%, Ship Trade Power +20%                |
 | Pele                                                                | Discipline +5%, Siege Ability +5%                           |
 | Namaka                                                              | Own Coast Naval Combat Bonus +1, Naval Morale +10%          |
