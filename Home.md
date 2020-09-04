@@ -57,13 +57,24 @@ Anyone can contribute to the wiki. If you want to become a contributor please re
 | Zikri        | Heir chance +100%, Institution Spread +15%, Centre of Trade Upgrade Cost -10%               | Piety    |
 	
 ### New Schools of Islam (All Schools of Islam are now randomised on game spawn)
-| Denomination | Country Effects            |
-|--------------|----------------------------|
-| Akbari       | Fire Damage Given +10%     |
-| Barelvi      | Fire Damage Received - 10% |
-| Nizari       | Diplomatic Tech Cost -5%   |
-| Quranic      | Core Creation Cost -10%    |
-| Usuli        | Military Tech Cost -5%     |
+| Denomination | Country Effects                 |
+|--------------|----------------------------------|
+| Akbari       | Fire Damage Given +10%           |
+| Alawite      | Reform Progress Growth +10%      |
+| Ashari       | Monthly Splendor +1              |
+| Azariqa      | Expand Administration Cost -10%  |
+| Barelvi      | Fire Damage Received - 10%       |
+| Ghulat       | Stability Cost -10%              |
+| Imami        | Spy Defense +10%                 |
+| Masmudi      | Army Tradition from battles +25% |
+| Maturidi     | Infantry Combat Ability +10%     |
+| Muhakkima    | Artillery Bonus vs Fort +1       |
+| Mutazilla    | Naval Tradition from Battle +25% |
+| Nadjat       | Naval Barrage Cost -20%          |
+| Nizari       | Diplomatic Tech Cost -5%         |
+| Quranic      | Core Creation Cost -10%          |
+| Usuli        | Military Tech Cost -5%           |
+| Zayidi       | May Perform Slave Raid           |
 
 ### Other adjustments for Islamic faiths
 | Piety loss at ruler death now 20% instead of vanilla 75% |
