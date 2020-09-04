@@ -51,7 +51,7 @@ Anyone can contribute to the wiki. If you want to become a contributor please re
 | Druze        | Heir chance +100%, Diplomatic Tech Cost reduction -10%, TOHER -1                            | Piety    |
 | Hurufi       | Heir chance +100%, Diplomatic Relation Slots +2, TOHER -1                                   | Piety    |
 | Kharijite    | Heir chance +100%, Improve Relations +20%, Harsh Treatment Cost -20%                        | Piety    |
-| Qarmatian    | Heir chance +100%, Ship Cost -10%, Heavy Ship Power -10%                                    | Piety    |
+| Qarmatian    | Heir chance +100%, Ship Cost -10%, Heavy Ship Power +10%                                    | Piety    |
 | Sufri        | Heir chance +100%, Defensiveness +10%, Hostile Attrition +1                                 | Piety    |
 | Yazidi       | Heir chance +100%, TOTF +3, TOHEA/TOHER -1, Advisor Pool +1, Missionary Strength +1%        | Piety    |
 | Zikri        | Heir chance +100%, Institution Spread +15%, Centre of Trade Upgrade Cost -10%               | Piety    |
