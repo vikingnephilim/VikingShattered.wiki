@@ -74,7 +74,7 @@ Anyone can contribute to the wiki. If you want to become a contributor please re
 | Nizari       | Diplomatic Tech Cost -5%         |
 | Quranic      | Core Creation Cost -10%          |
 | Usuli        | Military Tech Cost -5%           |
-| Zayidi       | May Perform Slave Raid           |
+| Zayidi       | Claim Duration +50%              |
 
 ### Other adjustments for Islamic faiths
 | Piety loss at ruler death now 20% instead of vanilla 75% |
