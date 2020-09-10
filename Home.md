@@ -182,6 +182,15 @@ Anyone can contribute to the wiki. If you want to become a contributor please re
 	
 ***
 
+### New flavours of Eastern
+| Denomination | Country Effects                                 | Mechanic |
+|--------------|-------------------------------------------------|----------|
+| Zen          | TO BE DETERMINED                                | Harmony  |
+| Taoism       | TO BE DETERMINED                                | Harmony  |
+| Tantra       | TO BE DETERMINED                                | Harmony  |
+	
+***
+
 ### New flavours of Zoroastrian
 | Denomination | Country Effects                                 | Mechanic |
 |--------------|-------------------------------------------------|----------|
@@ -190,7 +199,6 @@ Anyone can contribute to the wiki. If you want to become a contributor please re
 | Mazdaki      | National Unrest -3, National Tax +5%            | NONE     |
 	
 ***
-
 ### New flavours of Judaism
 | Denomination | Country Effects                                          | Mechanic |
 |--------------|----------------------------------------------------------|----------|
