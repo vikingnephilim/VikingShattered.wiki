@@ -18,6 +18,8 @@
 
 [Deities for Vishnuism](https://github.com/vikingnephilim/VikingShattered/wiki#deities-for-vishnuism)
 
+[New Flavours of Eastern](https://github.com/vikingnephilim/VikingShattered/wiki#new-flavours-of-eastern)
+
 [New Flavours of Zoroastrian](https://github.com/vikingnephilim/VikingShattered/wiki#new-flavours-of-zoroastrian)
 
 [New Flavours of Judaism](https://github.com/vikingnephilim/VikingShattered/wiki#new-flavours-of-judaism)
