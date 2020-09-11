@@ -427,16 +427,16 @@ Want to help improve the wiki? Anyone can contribute to the wiki. If you want to
 ! Country Effects
 ! Mechanic
 |-
-| Zen
-| TO BE DETERMINED
+| Tantra
+| Religious Unity +50%, Years of Nationalism -5
 | Harmony
 |-
 | Taoism
-| TO BE DETERMINED
+| TOHER +2, National Unrest -1
 | Harmony
 |-
-| Tantra
-| TO BE DETERMINED
+| Zen
+| Monthly Splendor +1, Power Projection From Insults +10%
 | Harmony
 |}
 === New flavours of Zoroastrian ===
@@ -525,7 +525,7 @@ Want to help improve the wiki? Anyone can contribute to the wiki. If you want to
 | Diplomatic Reputation +1, Colonial Growth +15
 | Cults
 |-
-| Slovianskan
+| Slovianskan (Previously Baltic Pagan Reformed)
 | Culture Conversion Cost -15%, Missionary Strength +3%
 | Syncretic Faith Ability
 |-
@@ -533,7 +533,7 @@ Want to help improve the wiki? Anyone can contribute to the wiki. If you want to
 | Defensiveness +10%, Number of Accepted Cultures +1
 | Syncretic Faith Ability
 |-
-| Vidilist
+| Vidilist (Slavic Pagan Reformed)
 | TOTF +1, Fort Maintenance -10%
 | Syncretic Faith Ability
 |-
