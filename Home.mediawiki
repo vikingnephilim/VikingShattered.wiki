@@ -173,6 +173,7 @@ Want to help improve the wiki? Anyone can contribute to the wiki. If you want to
 {|
 ! Denomination
 ! Country Effects
+|-
 | Alawite
 | Reform Progress Growth +10% & Expand Administration Cost -10%
 |-
