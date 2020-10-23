@@ -169,55 +169,43 @@ Want to help improve the wiki? Anyone can contribute to the wiki. If you want to
 | Heir chance +100%, Institution Spread +15%, Centre of Trade Upgrade Cost -10%
 | Piety
 |}
-=== New Schools of Islam (All Schools of Islam are now randomised on game spawn) === 
+=== Schools of Islam (All Schools of Islam are now randomised on game spawn) === 
 {|
 ! Denomination
 ! Country Effects
-|-
-| Akbari
-| Fire Damage Given +10%
-|-
 | Alawite
-| Reform Progress Growth +10%
+| Reform Progress Growth +10% & Expand Administration Cost -10%
 |-
-| Ashari
-| Monthly Splendor +1
+| Hanafi
+| Monthly Splendor +1 & Admin Tech Cost -5%
 |-
-| Azariqa
-| Expand Administration Cost -10%
+| Hanbali
+| Stability Cost -10% & Aggressive Expansion Impact -10%
 |-
-| Barelvi
-| Fire Damage Received - 10%
+| Ismaeli
+| Legitimacy (or government equivalent) +1 yearly & Spy Defense +10%
 |-
-| Ghulat
-| Stability Cost -10%
+| Jafari
+| Fire Damage Received -10% & Shock Damage Given +10%
 |-
-| Imami
-| Spy Defense +10%
-|-
-| Masmudi
-| Army Tradition from battles +25%
+| Maliki
+| Development Cost -10% & Core Creation Cost -10%, 
 |-
 | Maturidi
-| Infantry Combat Ability +10%
+| Infantry Combat Ability +10% &  Army Tradition from battles +25%
 |-
 | Muhakkima
-| Artillery Bonus vs Fort +1
+| Artillery Bonus vs Fort +1 &  Military Tech Cost -5%
 |-
 | Mutazilla
-| Naval Tradition from Battle +25%
+| Naval Barrage Cost -20% & Naval Tradition from Battle +25%
 |-
-| Nadjat
-| Naval Barrage Cost -20%
+| Shafii
+| Diplomatic Tech Cost -5%, Merchants +1
 |-
-| Nizari
-| Diplomatic Tech Cost -5%
+| Zaidi
+| Shock Damage Received -10%, Fire Damage Given +10%
 |-
-| Quranic
-| Core Creation Cost -10%
-|-
-| Usuli
-| Military Tech Cost -5%
 |}
 === Other adjustments for Islamic faiths ===
 {|
