@@ -4,9 +4,9 @@
 === Original Game Religions ===
 
 {|
-!width="11%"| Denomination
-!width="79%"| Country Effects
-!width="8%"| Mechanic
+! Denomination
+! Country Effects
+! Mechanic
 |-
 | Anglican
 | -10% Development Cost, Innovativeness +50%
@@ -128,7 +128,9 @@
 | TOTF +2, Trade Efficiency +10%
 | None
 |}
+
 === New flavours of Islam ===
+
 {|
 ! Denomination
 ! Country Effects
@@ -481,7 +483,7 @@
 |-
 | Druidic
 | Discipline +5%, Female Advisor Chance +50%
-| Cults
+| Syncretic Faith Ability
 |-
 | Hellenic
 | TOTF +1, TOHER +1
@@ -523,36 +525,7 @@
 | TOTF +3, Hostile Attrition +1
 | Syncretic Faith Ability
 |}
-=== Cults for Druidic ===
 
-{|
-! Cults
-! Country Effects
-|-
-| Faeries
-| Movement Speed +25%
-|-
-| Wickerman
-| Missionary Strength +3%
-|-
-| Druidic Emissary
-| Diplomatic Reputation +2
-|-
-| Forest Mists
-| Production Efficiency +15%
-|-
-| Esbat
-| Land Leader Siege +1, Land Leader Fire +1
-|-
-| Muslim Influences
-| Idea Cost -10%
-|-
-| Christian Influences
-| Institution Spread +10%
-|-
-| Norse Influences
-| Colonists +2
-|}
 === Deities for Hellenic ===
 {|
 ! Deity
