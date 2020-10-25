@@ -169,42 +169,42 @@ Want to help improve the wiki? Anyone can contribute to the wiki. If you want to
 | Heir chance +100%, Institution Spread +15%, Centre of Trade Upgrade Cost -10%
 | Piety
 |}
-=== Schools of Islam (All Schools of Islam are now randomised on game spawn) === 
+=== Schools of Islam === 
 {|
 ! Denomination
 ! Country Effects
 |-
-| Alawite
+| Alawite - Fez Starting
 | Reform Progress Growth +10% & Expand Administration Cost -10%
 |-
-| Hanafi
+| Hanafi - Ardabil Starting
 | Monthly Splendor +1 & Admin Tech Cost -5%
 |-
-| Hanbali
+| Hanbali - Hisn Kayfa Starting
 | Stability Cost -10% & Aggressive Expansion Impact -10%
 |-
-| Ismaeli
+| Ismaeli - Oman Starting
 | Legitimacy (or government equivalent) +1 yearly & Spy Defense +10%
 |-
-| Jafari
+| Jafari - Multan Starting
 | Fire Damage Received -10% & Shock Damage Given +10%
 |-
-| Maliki
+| Maliki - Syria Starting
 | Development Cost -10% & Core Creation Cost -10%, 
 |-
-| Maturidi
+| Maturidi - Haasa Starting
 | Infantry Combat Ability +10% &  Army Tradition from battles +25%
 |-
-| Muhakkima
+| Muhakkima - Eretna Starting
 | Artillery Bonus vs Fort +1 &  Military Tech Cost -5%
 |-
-| Mutazilla
+| Mutazilla - Aden Starting
 | Naval Barrage Cost -20% & Naval Tradition from Battle +25%
 |-
-| Shafii
+| Shafii - Granada Starting
 | Diplomatic Tech Cost -5%, Merchants +1
 |-
-| Zaidi
+| Zaidi - Assyria Starting
 | Shock Damage Received -10%, Fire Damage Given +10%
 |-
 |}
