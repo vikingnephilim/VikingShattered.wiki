@@ -59,15 +59,15 @@ Cultures have been adjusted so that they more accurate reflect the cultures of t
 |                   |                  | Kashmiri         | Mexican                 |                       |                   |                     |
 |                   |                  |                  | Valencian               |                       |                   |                     |
 |                   |                  |                  |                         |                       |                   |                     |
-| **Japanese**      | **Je**             | **Kamchatkan**    | **Kongolese (to be split)** | **Korean**             |**Kushitic**         | **Latin (to be split)** |
-| Kanto             | Charruan         | Ainu             | Lunda                   | Korean                | Somali            | Lombard             |
-| Chubu             | Ge               | Kamchatkan       | Luba                    | Gogoyureo             | Harari            | Tuscan              |
-| Togoku            |                  |                  | Kongolese               | Silla                 | Afar              | Romagnan            |
-| Kansai            |                  |                  | Kuba                    | Baekje                | Oromo             | Corsican            |
-| Saigoku           |                  |                  | Yaka                    |                       | Tigray            | Ligurian            |
-| Kyushuan          |                  |                  | Mbundu                  |                       | Sidamo            | Venetian            |
-|                   |                  |                  | Chokwe                  |                       | Amhara            | Piedmontese         |
-|                   |                  |                  | Mbangala                |                       |                   | Umbrian             |
+| **Japanese**      | **Je**             | **Kamchatkan**    | **Kongolese (to be split)** | **Korean**             |**Kushitic**         | **Latin** |
+| Kanto             | Charruan         | Ainu             | Lunda                   | Korean                | Somali            | Tuscan             |
+| Chubu             | Ge               | Kamchatkan       | Luba                    | Gogoyureo             | Harari            | Romagnan              |
+| Togoku            |                  |                  | Kongolese               | Silla                 | Afar              | Corsican             |
+| Kansai            |                  |                  | Kuba                    | Baekje                | Oromo             |  Umbrian          |
+| Saigoku           |                  |                  | Yaka                    |                       | Tigray            |             |
+| Kyushuan          |                  |                  | Mbundu                  |                       | Sidamo            |            |
+|                   |                  |                  | Chokwe                  |                       | Amhara            |          |
+|                   |                  |                  | Mbangala                |                       |                   |              |
 |                   |                  |                  | Jukun                   |                       |                   |                     |
 |                   |                  |                  | Sawabantu               |                       |                   |                     |
 |                   |                  |                  |                         |                       |                   |                     |
@@ -120,11 +120,11 @@ Cultures have been adjusted so that they more accurate reflect the cultures of t
 |                   |                  |                  | Mossi                   | Rajput                | Mercian           |                     |
 |                   |                  |                  | Dagomba                 | Malvi                 | Northumbrian      |                     |
 |                   |                  |                  |                         |                       |                   |                     |
-| **West Slavic**      |                  |                  |                         |                       |                   |                     |
-| Czech             |                  |                  |                         |                       |                   |                     |
-| Polish            |                  |                  |                         |                       |                   |                     |
-| Silesian          |                  |                  |                         |                       |                   |                     |
-| Slovak            |                  |                  |                         |                       |                   |                     |
+| **West Slavic**      | **Alpine Latin**    |                  |                         |                       |                   |                     |
+| Czech             | Ligurian         |                  |                         |                       |                   |                     |
+| Polish            | Venetian         |                  |                         |                       |                   |                     |
+| Silesian          | Piedmontese      |                  |                         |                       |                   |                     |
+| Slovak            | Lombard          |                  |                         |                       |                   |                     |
 | Sorbian           |                  |                  |                         |                       |                   |                     |
 
 More Culture Tables will be added as time comes. Lots of culture differences to base game, so please bear with us!
