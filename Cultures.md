@@ -1,4 +1,4 @@
-Cultures have been adjusted so that they more accurate reflect the cultures of the time. Many have stayed the same, but the culture GROUPS have also been adjusted.
+Cultures have been adjusted so that they more accurate reflect the cultures of the time. Many have stayed the same, but the culture GROUPS have also been adjusted. The base game has 68 culture groups, this mod (to date) has 95, which will likely be expanded as new DLCs come out.
 
 | **Alpine Latin** | **Altaic** | **Andean** | **Apachean** | **Araucanian** | **Aridoamerican** | **Baltic** |
 |----------------|---------|----------|----------------|------------|---------------|------------|
