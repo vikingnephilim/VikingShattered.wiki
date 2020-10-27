@@ -82,8 +82,8 @@ Cultures have been adjusted so that they more accurate reflect the cultures of t
 | Filipino    | Pskovian    | Catalan        | Tlapanec   | Melanesian | Yokuts   | Punic      |
 |             |             | Gascon         |            | Moluccan   |          | Naini      |
 |             |             | Occitan        |            |            |          |            |
-|             | Yucatec     |                |            |            |          |            |
-|                |         |          |                |            |               |            |
+|             |             |                |            |            |          |            |
+|             |             |                |            |            |          |            |
 | **Plains Algonquin** | **Polynesian** | **Ruthenian** | **Sahelian** | **Sapmi** | **Scandinavian** | **Shan Mai Wenhua** |
 | Cheyenne         | Hawaiian   | Black Ruthenian | Hausa       | Ter   | Danish       | Miao            |
 | Blackfoot        | Maori      | Halychian       | Kanuri      | Lule  | Geatish      | Jin             |
