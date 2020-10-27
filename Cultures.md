@@ -1,130 +1,122 @@
 Cultures have been adjusted so that they more accurate reflect the cultures of the time. Many have stayed the same, but the culture GROUPS have also been adjusted.
-|                   |                  |                  |                         |                       |                   |                     |
-|-------------------|------------------|------------------|-------------------------|-----------------------|-------------------|---------------------|
-|**Altaic**            | **Andean**           | **Apachean**         | **Araucanian**              | **Aridoamerican**         | **Baltic**            | **British**             |
-| Khalkha           | Aimara           | Eastern Apache   | Het                     | Chichimecan           | Aukstatian        | American            |
-| Korchin           | Chimuan          | Lipan            | Huarpe                  | Guamares              | Latgalian         | Canadian            |
-| Mongol            | Diaguita         | Mescalero        | Mapuche                 | Otomi                 | Samogotian        | English             |
-| Oirat             | Quechua          | Navajo           | Patagonian              | Tecos                 | Yotvingian        |                     |
-| Uyghur            |                  |                  |                         | Tepic                 |                   |                     |
-|                   |                  |                  |                         |                       |                   |                     |
-| **Burman**            | **Byzantine**        | **Caddoan**          | **Caribbean**               | **Carpathian**            | **Caucasian**         | **Celto Iberian**       |
-| Arakanese         | Cimmerian        | Wichita          | Taino                   | Cuman                 | Armenian          | Asturian            |
-| Burmese           | Coptic Greek     | Caddo            | Carib                   | Hungarian             | Circassian        | Basque              |
-| Chin              | Epirote          | Pawnee           | Guajiro                 | Romanian              | Dagestani         | Brazillian          |
-| Kachin            | Greek            |                  | Maipurean               | Transylvanian         | Georgian          | Galician            |
-| Karen             | Insular Greek    |                  |                         |                       | Shirvani          | Portoccan           |
-| Mon               | Peloponesian     |                  |                         |                       |                   | Portuguese          |
-|                   | Pontic           |                  |                         |                       |                   |                     |
-|                   |                  |                  |                         |                       |                   |                     |
-| **Central Algonquin** | **Central American** | **Central Indic**    | **Chibchan**                | **Chinese (to be split)** | **Dravidian**         | **Eastern Algonquin**   |
-| Shawnee           | Aztec            | Gondi            | Muisca                  | Manchu (New)          | Kannada           | Delaware            |
-| Illini            | Matlazinca       | Garjati          | Cara                    | Zhili                 | Malayalam         | Abenaki             |
-| Anishinabe        | Purepecha        | Jharkandi        | Miskito                 | Miao                  | Tamil             | Mikmaq              |
-| Cree              | Totonac          | Totonac          |                         | Cantonese             | Telegu            | Mahican             |
-| Mesquakie         |                  |                  |                         | Jin                   |                   | Powhatan            |
-|                   |                  |                  |                         | Wu                    |                   | Pequot              |
-|                   |                  |                  |                         | Chiman                |                   |                     |
-|                   |                  |                  |                         | Hakka                 |                   |                     |
-|                   |                  |                  |                         | Gan                   |                   |                     |
-|                   |                  |                  |                         | Xiang                 |                   |                     |
-|                   |                  |                  |                         | Sichuanese            |                   |                     |
-|                   |                  |                  |                         | Jianghuai             |                   |                     |
-|                   |                  |                  |                         | Xibei                 |                   |                     |
-|                   |                  |                  |                         | Hubei                 |                   |                     |
-|                   |                  |                  |                         | Shandong              |                   |                     |
-|                   |                  |                  |                         |                       |                   |                     |
-| **East Aryan**        | **East Bantu**       | **East Iranian**     | **East Malay**              | **East Slavic**           | **East Turkic**       | **Egyptian**            |
-| Assamese          | Takama           | Pashtun          | Sumatran                | Muscovite             | Kazakh            | Libyan              |
-| Bengali           | Bena             | Baluchi          | Javanese                | Ryazanian             | Kyrgyz            | Badawi              |
-| Bihari            | Bantu            | Afghani          |                         | Tverian               | Turkmeni          | Saiidi              |
-| Kochi             | Swahili          |                  |                         | Zalessian             | Uzbek             | Syrian              |
-| Pahari            |                  |                  |                         |                       |                   | Egyptian            |
-| Nepali            |                  |                  |                         |                       |                   |                     |
-| Oriya             |                  |                  |                         |                       |                   |                     |
-|                   |                  |                  |                         |                       |                   |                     |
-| **Eskaleut**         | **Evenki**           | **French**           | **Finnic**                  | **Finno Ugric**           | **Gaelic**            |  **Gallic French**      |
-| Aleutian          | Evenk            | Angevin          | Estonian                | Uralic                | Breton            | Norman              |
-| Inuit             | Yakut            | Burgundian       | Finnish                 | Samoyed               | Cornish           | Picard              |
-|                   | Yukagyr          | Francien         | Karelian                | Ostyaki               | Highland Scottish | Wallonian           |
-|                   | Buryat           |                  |                         | Ingrian               | Irish             |                     |
-|                   | Tungus           |                  |                         |                       | Scottish          |                     |
-|                   | Manchu (Old)     |                  |                         |                       | Welsh             |                     |
-|                   |                  |                  |                         |                       |                   |                     |
-| **Germanic**          | **Great Lakes**      | **Hindustani**       | **Iberian**                | **Illyrian**              | **Iranian**           | **Iroquoian**           |
-| Franconian        | Rwandan          | Avadhi           | Aragonese               | Albanian              | Persian           | Iroquois            |
-| Hessian           | Ganda            | Hindvi           | Balearic                | Zetan                 | Mazandarani       | Cherokee            |
-| Saxon             | Masaba           | Bundeli          | Castillian              | Dalmatian             | Khorosani         | Huron               |
-| Sudetan           |                  | Panjabi          | Leonese                 |                       |                   | Susquehannock       |
-|                   |                  | Kashmiri         | Mexican                 |                       |                   |                     |
-|                   |                  |                  | Valencian               |                       |                   |                     |
-|                   |                  |                  |                         |                       |                   |                     |
-| **Japanese**      | **Je**             | **Kamchatkan**    | **Kongolese (to be split)** | **Korean**             |**Kushitic**         | **Latin** |
-| Kanto             | Charruan         | Ainu             | Lunda                   | Korean                | Somali            | Tuscan             |
-| Chubu             | Ge               | Kamchatkan       | Luba                    | Gogoyureo             | Harari            | Romagnan              |
-| Togoku            |                  |                  | Kongolese               | Silla                 | Afar              | Corsican             |
-| Kansai            |                  |                  | Kuba                    | Baekje                | Oromo             |  Umbrian          |
-| Saigoku           |                  |                  | Yaka                    |                       | Tigray            |             |
-| Kyushuan          |                  |                  | Mbundu                  |                       | Sidamo            |            |
-|                   |                  |                  | Chokwe                  |                       | Amhara            |          |
-|                   |                  |                  | Mbangala                |                       |                   |              |
-|                   |                  |                  | Jukun                   |                       |                   |                     |
-|                   |                  |                  | Sawabantu               |                       |                   |                     |
-|                   |                  |                  |                         |                       |                   |                     |
-| **Levantine**         | **Madagascan**     | **Maghrebi**       | **Mala**                  | **Mande**            | **Maranon**         | **Mataco**              |
-| Bedouin           | Sakalavan        | Algerian         | Bornean                 | Mali                  | Jivaro            | Chacoan             |
-| Hejazi            | Madagasque       | Andalucian       | South Bornean           | Songhai               | Chachapoyan       |                     |
-| Mashriq           | Bara             | Berber           | Sulawesi                | Soninke               |                   |                     |
-| Najdi             | Betsimisarakan   | Moroccan         |                         | Bambara               |                   |                     |
-|                   |                  | Tunisian         |                         | Bozo                  |                   |                     |
-|                   |                  |                  |                         | Dyola                 |                   |                     |
-|                   |                  |                  |                         |                       |                   |                     |
-| **Maya**             | **Mezzagiorno**   | **Muskogean**      | **Na Dene**                 | **Norse**                | **North Germanic**   | **North Malay**        |
-| Chontales         | Sardianian       | Creek            | Chipewyan               | Faroese               | Pommeranian       | Cham                |
-| Highland Mayan    | Neapolitan       | Chocktaw         | Haida                   | Icelandic             | Prussian          | Malayan             |
-| Lacandon          | Sicilian         | Chickasaw        | Athabascan              | Vinlandic             | Lower Saxon       | Filipino            |
-| Putun             | Maltese          |                  |                         |                       | Hannoverian       |                     |
-| Wastek            |                  |                  |                         |                       |                   |                     |
-| Yucatec           |                  |                  |                         |                       |                   |                     |
-|                   |                  |                  |                         |                       |                   |                     |
-|**Novgorodian**     | **Occitan French**   | **Otomanguan**      | **Pacific**                 | **Penutian**           | **Phoenician**        | **Plains Algonquin**   |
-| Ilmenian          | Aquitaine        | Zapotek          | Papuan                  | Salish                | Phoenician        | Cheyenne            |
-| Pomor             | Artipan          | Mixtec           | Aboriginal              | Chinook               | Hebrew            | Blackfoot           |
-| Pskovian          | Catalan          | Tlapanec         | Melanesian              | Yokuts                | Punic             | Arapaho             |
-|                   | Gascon           |                  | Moluccan                |                       | Naini             |                     |
-|                   | Occitan          |                  |                         |                       |                   |                     |
-|                   |                  |                  |                         |                       |                   |                     |
-| **Polynesian**      | **Ruthenian**      | **Sahelian**   | **Sapmi**               | **Scandinavian**       | **Siouan**          | **Sonoran**           |
-| Hawaiian          | Black Ruthenian  | Hausa            | Ter                     | Danish                | Dakota            | Pueblo              |
-| Maori             | Halychian        | Kanuri           | Lule                    | Geatish               | Nakota            | Piman               |
-| Samoan            | Kozak            | Bilala           | Inari                   | Norwegian             | Chiwere           | Shoshone            |
-| Taiwanese         | Smolenskian      | Tuareg           |                         | Scanian               | Osage             | Kiowa               |
-|                   | Ukranian         | Senegambian      |                         | Swedish               | Catawbe           |                     |
-|                   | White Ruthenian  | Fulani           |                         |                       |                   |                     |
-|                   |                  |                  |                         |                       |                   |                     |
-|                   |                  |                  |                         |                       |                   |                     |
-| **South Arabian**     | **South African**    | **South East Asian** | **South Germanic**          | **South Slavic**          | **Sudanese**       | **Tartar**              |
-| Omani             | Makua            | Central Thai     | Austrian                | Bosnian               | Acholi            | Astrakhani          |
-| Yemeni            | Nguni            | Lao              | Bavarian                | Bulgarian             | Nubian            | Bashkir             |
-| Mahri             | Bemba            | Northern Thai    | Swabian                 | Croatian              | Beja              | Crimean             |
-| Gulf Arabic       | Khoisan          | Shan             | Swiss                   | Serbian               |                   | Kazani              |
-|                   | Shona            | Zhuang           |                         | Slovene               |                   | Mishar              |
-|                   | Nyasa            | Khmer            |                         |                       |                   | Nogay               |
-|                   |                  | Vietnamese       |                         |                       |                   | Siberian            |
-|                   |                  |                  |                         |                       |                   |                     |
-| **Tibetan**           | **Tupi**             | **Turkish**        | **West African**            | **West Aryan**            | **West Germanic**    | **West Persian**        |
-| Tibetan           | Tupinamba        | Cillician        | Yorumba                 | Gujarati              | Anglo Saxon       | Azeri               |
-| Yi                | Guarani          | Sahili           | Aka                     | Saurashtri            | Dutch             | Kurdish             |
-| Bai               |                  | Azerbaijani      | Nupe                    | Marathi               | Flemish           | Luri                |
-|                   |                  | Turkish          | Fon                     | Sindhi                | Frisian           |                     |
-|                   |                  |                  | Mossi                   | Rajput                | Mercian           |                     |
-|                   |                  |                  | Dagomba                 | Malvi                 | Northumbrian      |                     |
-|                   |                  |                  |                         |                       |                   |                     |
-| **West Slavic**      | **Alpine Latin**    |                  |                         |                       |                   |                     |
-| Czech             | Ligurian         |                  |                         |                       |                   |                     |
-| Polish            | Venetian         |                  |                         |                       |                   |                     |
-| Silesian          | Piedmontese      |                  |                         |                       |                   |                     |
-| Slovak            | Lombard          |                  |                         |                       |                   |                     |
-| Sorbian           |                  |                  |                         |                       |                   |                     |
+
+| **Alpine Latin** | **Altaic** | **Andean** | **Apachean** | **Araucanian** | **Aridoamerican** | **Baltic** |
+|----------------|---------|----------|----------------|------------|---------------|------------|
+| Ligurian       | Khalkha | Aimara   | Eastern Apache | Het        | Chichimecan   | Aukstatian |
+| Venetian       | Korchin | Chimuan  | Lipan          | Huarpe     | Guamares      | Latgalian  |
+| Piedmontese    | Mongol  | Diaguita | Mescalero      | Mapuche    | Otomi         | Samogotian |
+| Lombard        | Oirat   | Quechua  | Navajo         | Patagonian | Tecos         | Yotvingian |
+|                | Uyghur  |          |                |            | Tepic         |            |
+|                |         |          |                |            |               |            |
+| **British** | **Burman** | **Byzantine** | **Caddoan** | **Caribbean** | **Carpathian** | **Caucasian** |
+| American | Arakanese | Cimmerian     | Wichita | Taino     | Cuman         | Armenian   |
+| Canadian | Burmese   | Epirote       | Caddo   | Carib     | Hungarian     | Circassian |
+| English  | Chin      | Greek         | Pawnee  | Guajiro   | Romanian      | Dagestani  |
+|          | Kachin    | Insular Greek |         | Maipurean | Transylvanian | Georgian   |
+|          | Karen     | Peloponesian  |         |           |               | Shirvani   |
+|          | Mon       | Pontic        |         |           |               |            |
+|                |         |          |                |            |               |            |
+| **Celto Iberian** | **Central Algonquin** | **Central American** | **Central Indic** | **Chibchan** | **Dravidian** | **Eastern Algonquin** |
+| Asturian      | Shawnee           | Aztec            | Gondi         | Muisca   | Kannada   | Delaware          |
+| Basque        | Illini            | Matlazinca       | Garjati       | Cara     | Malayalam | Abenaki           |
+| Brazillian    | Anishinabe        | Purepecha        | Malvi         | Miskito  | Sinhalese | Mikmaq            |
+| Galician      | Cree              | Totonac          | Oriya         |          | Tamil     | Mahican           |
+| Portoccan     | Mesquakie         |                  |               |          | Telegu    | Powhatan          |
+| Portuguese    |                   |                  |               |          |           | Pequot            |
+|                |         |          |                |            |               |            |
+| **East Aryan** | **East Bantu** | **East Iranian** | **East Malay** | **East Slavic** | **East Turkic** | **Egyptian** |
+| Assamese   | Takama     | Pashtun      | Sumatran   | Muscovite   | Kazakh      | Libyan   |
+| Bengali    | Bena       | Baluchi      | Javanese   | Ryazanian   | Kyrgyz      | Badawi   |
+| Bihari     | Bantu      | Afghani      |            | Tverian     | Turkmeni    | Saiidi   |
+| Jharkandi  | Swahili    |              |            | Zalessian   | Uzbek       | Syrian   |
+| Kochi      |            |              |            |             |             | Egyptian |
+| Nepali     |            |              |            |             |             |          |
+|                |         |          |                |            |               |            |
+| **Eskaleut** | **Evenki** | **French** | **Finnic** | **Finno Ugric** | **Gaelic** | **Gallic French** |
+| Aleutian | Evenk        | Angevin    | Estonian | Uralic      | Breton            | Norman        |
+| Inuit    | Yakut        | Burgundian | Finnish  | Samoyed     | Cornish           | Picard        |
+|          | Yukagyr      | Francien   | Karelian | Ostyaki     | Highland Scottish | Wallonian     |
+|          | Buryat       |            |          | Ingrian     | Irish             |               |
+|          | Tungus       |            |          |             | Scottish          |               |
+|          | Manchu (Old) |            |          |             | Welsh             |               |
+|                |         |          |                |            |               |            |
+| **Gan Zao Wenhua** | **Germanic** | **Great Lakes** | **Hindustani** | **Iberian** | **Illyrian** | **Iranian** |
+| Gan            | Franconian | Rwandan     | Avadhi     | Aragonese  | Albanian  | Persian     |
+| Hubei          | Hessian    | Ganda       | Hindvi     | Balearic   | Zetan     | Mazandarani |
+| Manchu (New)   | Saxon      | Masaba      | Bundeli    | Castillian | Dalmatian | Khorosani   |
+| Shandong       | Sudetan    |             | Kashmiri     | Leonese    |           |             |
+| Zhili          |            |             | Pahari   | Mexican    |           |             |
+| Zhongyuan      |            |             | Panjabi            | Valencian  |           |             |
+|                |         |          |                |            |               |            |
+| **Iroquoian** | **Japanese** | **Je** | **Kamchatkan** | **Kongolese (to be split)** | **Korean** | **Kushitic** |
+| Iroquois      | Kanto    | Charruan | Ainu       | Lunda                   | Korean    | Somali   |
+| Cherokee      | Chubu    | Ge       | Kamchatkan | Luba                    | Gogoyureo | Harari   |
+| Huron         | Togoku   |          |            | Kongolese               | Silla     | Afar     |
+| Susquehannock | Kansai   |          |            | Kuba                    | Baekje    | Oromo    |
+|               | Saigoku  |          |            | Yaka                    |           | Tigray   |
+|               | Kyushuan |          |            | Mbundu                  |           | Sidamo   |
+|               |          |          |            | Chokwe                  |           | Amhara   |
+|               |          |          |            | Mbangala                |           |          |
+|               |          |          |            | Jukun                   |           |          |
+|               |          |          |            | Sawabantu               |           |          |
+|                |         |          |                |            |               |            |
+| **Latin** | **Levantine** | **Madagascan** | **Maghrebi** | **Mala** | **Mande** | **Maranon** |
+| Tuscan   | Bedouin   | Sakalavan      | Algerian   | Bornean       | Mali    | Jivaro      |
+| Romagnan | Hejazi    | Madagasque     | Andalucian | South Bornean | Songhai | Chachapoyan |
+| Corsican | Mashriq   | Bara           | Berber     | Sulawesi      | Soninke |             |
+| Umbrian  | Najdi     | Betsimisarakan | Moroccan   |               | Bambara |             |
+|          |           |                | Tunisian   |               | Bozo    |             |
+|          |           |                |            |               | Dyola   |             |
+|                |         |          |                |            |               |            |
+| **Mataco**  | **Maya** | **Mezzagiorno** | **Muskogean** | **Na Dene** | **Norse** | **North Germanic** |
+| Chacoan | Chontales      | Sardianian  | Creek     | Chipewyan  | Faroese   | Pommeranian    |
+|         | Highland Mayan | Neapolitan  | Chocktaw  | Haida      | Icelandic | Prussian       |
+|         | Lacandon       | Sicilian    | Chickasaw | Athabascan | Vinlandic | Lower Saxon    |
+|         | Putun          | Maltese     |           |            |           | Hannoverian    |
+|         | Wastek         |             |           |            |           |                |
+|         | Yucatec        |             |           |            |           |                |
+|                |         |          |                |            |               |            |
+| **North Malay** | **Novgorodian** | **Occitan French** | **Otomanguan** | **Pacific** | **Penutian** | **Phoenician** |
+| Cham        | Ilmenian    | Aquitaine      | Zapotek    | Papuan     | Salish   | Phoenician |
+| Malayan     | Pomor       | Artipan        | Mixtec     | Aboriginal | Chinook  | Hebrew     |
+| Filipino    | Pskovian    | Catalan        | Tlapanec   | Melanesian | Yokuts   | Punic      |
+|             |             | Gascon         |            | Moluccan   |          | Naini      |
+|             |             | Occitan        |            |            |          |            |
+|             | Yucatec     |                |            |            |          |            |
+|                |         |          |                |            |               |            |
+| **Plains Algonquin** | **Polynesian** | **Ruthenian** | **Sahelian** | **Sapmi** | **Scandinavian** | **Shan Mai Wenhua** |
+| Cheyenne         | Hawaiian   | Black Ruthenian | Hausa       | Ter   | Danish       | Miao            |
+| Blackfoot        | Maori      | Halychian       | Kanuri      | Lule  | Geatish      | Jin             |
+| Arapaho          | Samoan     | Kozak           | Bilala      | Inari | Norwegian    | Sichuanese      |
+|                  | Taiwanese  | Smolenskian     | Tuareg      |       | Scanian      | Xiang           |
+|                  |            | Ukranian        | Senegambian |       | Swedish      | Xibei           |
+|                  |            | White Ruthenian | Fulani      |       |              |                 |
+|                |         |          |                |            |               |            |
+| **Siouan** | **Sonoran** | **South Arabian** | **South African** | **South East Asian** | **South Germanic** | **South Slavic** |
+| Dakota  | Pueblo   | Omani         | Makua         | Central Thai     | Austrian       | Bosnian      |
+| Nakota  | Piman    | Yemeni        | Nguni         | Lao              | Bavarian       | Bulgarian    |
+| Chiwere | Shoshone | Mahri         | Bemba         | Northern Thai    | Swabian        | Croatian     |
+| Osage   | Kiowa    | Gulf Arabic   | Khoisan       | Shan             | Swiss          | Serbian      |
+| Catawbe |          |               | Shona         | Zhuang           |                | Slovene      |
+|         |          |               | Nyasa         | Khmer            |                |              |
+|         |          |               |               | Vietnamese       |                |              |
+|                |         |          |                |            |               |            |
+| **Sudanese** | **Tartar** | **Tibetan** | **Tupi** | **Turkish** | **West African** | **West Aryan** |
+| Acholi   | Astrakhani | Tibetan | Tupinamba | Cillician   | Yorumba      | Gujarati   |
+| Nubian   | Bashkir    | Yi      | Guarani   | Sahili      | Aka          | Saurashtri |
+| Beja     | Crimean    | Bai     |           | Azerbaijani | Nupe         | Marathi    |
+|          | Kazani     |         |           | Turkish     | Fon          | Sindhi     |
+|          | Mishar     |         |           |             | Mossi        | Rajput     |
+|          | Nogay      |         |           |             | Dagomba      |            |
+|          | Siberian   |         |           |             |              |            |
+|                |         |          |                |            |               |            |
+| **West Germanic** | **West Persian** | **West Slavic** | **Yan Hai Wenhua** |   |   |   |
+| Anglo Saxon   | Azeri        | Czech       | Cantonese      |   |   |   |
+| Dutch         | Kurdish      | Polish      | Chiman         |   |   |   |
+| Flemish       | Luri         | Silesian    | Hakka          |   |   |   |
+| Frisian       |              | Slovak      | Jianghuai      |   |   |   |
+| Mercian       |              | Sorbian     | Wu             |   |   |   |
+| Northumbrian  |              |             |                |   |   |   |
+|                |         |          |                |            |               |            |
 
 More Culture Tables will be added as time comes. Lots of culture differences to base game, so please bear with us!
