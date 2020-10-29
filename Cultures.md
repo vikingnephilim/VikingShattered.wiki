@@ -112,4 +112,5 @@ Cultures have been adjusted so that they more accurate reflect the cultures of t
 | Sindhi     | Mercian       |              | Sorbian     | Wu             |   |   |
 |            | Northumbrian  |              |             |                |   |   |
 |                |         |          |                |            |               |            |
+
 More Culture Tables will be added as time comes. Lots of culture differences to base game, so please bear with us!
