@@ -48,17 +48,14 @@ Cultures have been adjusted so that they more accurate reflect the cultures of t
 | Zhili          |            |             | Pahari   | Mexican    |           |             |
 | Zhongyuan      |            |             | Panjabi            | Valencian  |           |             |
 |                |         |          |                |            |               |            |
-| **Iroquoian** | **Japanese** | **Je** | **Kamchatkan** | **Kongolese (to be split)** | **Korean** | **Kushitic** |
-| Iroquois      | Kanto    | Charruan | Ainu       | Lunda                   | Korean    | Somali   |
+| **Iroquoian** | **Japanese** | **Je** | **Kamchatkan** | **Kongolese** | **Korean** | **Kushitic** |
+| Iroquois      | Kanto    | Charruan | Ainu       | Jukun                | Korean    | Somali   |
 | Cherokee      | Chubu    | Ge       | Kamchatkan | Luba                    | Gogoyureo | Harari   |
-| Huron         | Togoku   |          |            | Kongolese               | Silla     | Afar     |
+| Huron         | Togoku   |          |            | Kongolese              | Silla     | Afar     |
 | Susquehannock | Kansai   |          |            | Kuba                    | Baekje    | Oromo    |
-|               | Saigoku  |          |            | Yaka                    |           | Tigray   |
-|               | Kyushuan |          |            | Mbundu                  |           | Sidamo   |
-|               |          |          |            | Chokwe                  |           | Amhara   |
-|               |          |          |            | Mbangala                |           |          |
-|               |          |          |            | Jukun                   |           |          |
-|               |          |          |            | Sawabantu               |           |          |
+|               | Saigoku  |          |            | Sawabantu                    |           | Tigray   |
+|               | Kyushuan |          |            |         |           | Sidamo   |
+|               |          |          |            |                   |           | Amhara   |
 |                |         |          |                |            |               |            |
 | **Latin** | **Levantine** | **Madagascan** | **Maghrebi** | **Mala** | **Mande** | **Maranon** |
 | Tuscan   | Bedouin   | Sakalavan      | Algerian   | Bornean       | Mali    | Jivaro      |
@@ -92,31 +89,31 @@ Cultures have been adjusted so that they more accurate reflect the cultures of t
 |                  |            | Ukranian        | Senegambian |       | Swedish      | Xibei           |
 |                  |            | White Ruthenian | Fulani      |       |              |                 |
 |                |         |          |                |            |               |            |
-| **Siouan** | **Sonoran** | **South Arabian** | **South African** | **South East Asian** | **South Germanic** | **South Slavic** |
-| Dakota  | Pueblo   | Omani         | Makua         | Central Thai     | Austrian       | Bosnian      |
-| Nakota  | Piman    | Yemeni        | Nguni         | Lao              | Bavarian       | Bulgarian    |
-| Chiwere | Shoshone | Mahri         | Bemba         | Northern Thai    | Swabian        | Croatian     |
-| Osage   | Kiowa    | Gulf Arabic   | Khoisan       | Shan             | Swiss          | Serbian      |
-| Catawbe |          |               | Shona         | Zhuang           |                | Slovene      |
-|         |          |               | Nyasa         | Khmer            |                |              |
-|         |          |               |               | Vietnamese       |                |              |
+| **Siouan** | **Sonoran** | **South Arabian** | **South African** | **South East Asian** | **South Germanic** | **South Kongolese** |
+| Dakota  | Pueblo   | Omani         | Makua         | Central Thai     | Austrian       | Chokwe          |
+| Nakota  | Piman    | Yemeni        | Nguni         | Lao              | Bavarian       | Lunda           |
+| Chiwere | Shoshone | Mahri         | Bemba         | Northern Thai    | Swabian        | Mbangala        |
+| Osage   | Kiowa    | Gulf Arabic   | Khoisan       | Shan             | Swiss          | Mbundu          |
+| Catawbe |          |               | Shona         | Zhuang           |                | Yaka            |
+|         |          |               | Nyasa         | Khmer            |                |                 |
+|         |          |               |               | Vietnamese       |                |                 |
+|         |          |            |         |           |             |              |            |
+| **South Slavic** | **Sudanese** | **Tartar**     | **Tibetan** | **Tupi**      | **Turkish**     | **West African** |
+| Bosnian    | Acholi   | Astrakhani | Tibetan | Tupinamba | Cillician   | Yorumba      |
+| Bulgarian     | Nubian   | Bashkir    | Yi      | Guarani   | Sahili      | Aka          |
+| Croatian    | Beja     | Crimean    | Bai     |           | Azerbaijani | Nupe         |
+| Serbian     |          | Kazani     |         |           | Turkish     | Fon          |
+| Slovene      |          | Mishar     |         |           |             | Mossi        |
+|              |          | Nogay      |         |           |             | Dagomba      |
+|              |          | Siberian   |         |           |             |              |
 |                |         |          |                |            |               |            |
-| **Sudanese** | **Tartar** | **Tibetan** | **Tupi** | **Turkish** | **West African** | **West Aryan** |
-| Acholi   | Astrakhani | Tibetan | Tupinamba | Cillician   | Yorumba      | Gujarati   |
-| Nubian   | Bashkir    | Yi      | Guarani   | Sahili      | Aka          | Saurashtri |
-| Beja     | Crimean    | Bai     |           | Azerbaijani | Nupe         | Marathi    |
-|          | Kazani     |         |           | Turkish     | Fon          | Sindhi     |
-|          | Mishar     |         |           |             | Mossi        | Rajput     |
-|          | Nogay      |         |           |             | Dagomba      |            |
-|          | Siberian   |         |           |             |              |            |
-|                |         |          |                |            |               |            |
-| **West Germanic** | **West Persian** | **West Slavic** | **Yan Hai Wenhua** |   |   |   |
-| Anglo Saxon   | Azeri        | Czech       | Cantonese      |   |   |   |
-| Dutch         | Kurdish      | Polish      | Chiman         |   |   |   |
-| Flemish       | Luri         | Silesian    | Hakka          |   |   |   |
-| Frisian       |              | Slovak      | Jianghuai      |   |   |   |
-| Mercian       |              | Sorbian     | Wu             |   |   |   |
-| Northumbrian  |              |             |                |   |   |   |
-|                |         |          |                |            |               |            |
+| **West Aryan** | **West Germanic** | **West Persian** | **West Slavic** | **Yan Hai Wenhua** |   |   |
+| Gujarati   | Anglo Saxon   | Azeri        | Czech       | Cantonese      |   |   |
+| Saurashtri | Dutch         | Kurdish      | Polish      | Chiman         |   |   |
+| Marathi    | Flemish       | Luri         | Silesian    | Hakka          |   |   |
+| Sindhi     | Frisian       |              | Slovak      | Jianghuai      |   |   |
+| Rajput     | Mercian       |              | Sorbian     | Wu             |   |   |
+|            | Northumbrian  |              |             |                |   |   |
+|            |               |              |             |                |   |   |
 
 More Culture Tables will be added as time comes. Lots of culture differences to base game, so please bear with us!
